@@ -1,0 +1,7 @@
+group,quantity,percent,se_pct,population,data_source
+Black,Black share of Black plus White,15.174301,1.508049,US adults aged 20+ with CKM stage 2 or higher,"NHANES 2011-2018, fasting subsample"
+Asian,Asian share of Asian plus White,6.966964,0.664504,US adults aged 20+ with CKM stage 2 or higher,"NHANES 2011-2018, fasting subsample"
+Hispanic/Latinx,Hispanic/Latinx share,14.225493,1.191973,US adults aged 20+ with CKM stage 2 or higher,"NHANES 2011-2018, fasting subsample"
+Female,Female share,48.802405,0.781785,US adults aged 20+ with CKM stage 2 or higher,"NHANES 2011-2018, fasting subsample"
+AI/AN,AI/AN share of AI/AN plus White,0.997021,0.002439,"US adults aged 20+, any CKM status","ACS 2012-2016 5-year, tables B01001C and B01001A"
+,CKM stage 2 or higher prevalence,63.53946,0.919396,"US adults aged 20+ (n=8801, weighted 214.3 million)","NHANES 2011-2018, fasting subsample"

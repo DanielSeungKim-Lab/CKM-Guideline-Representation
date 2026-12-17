@@ -1,0 +1,140 @@
+nct,acronym,start_year,enrollment,has_results,sponsor_class,ckm_domain,n_sites,n_us_sites,geography_registry,geography_analysis,lead_country,lead_country_named_entity,puerto_rico_site,baseline_age_years,baseline_age_statistic,race_usable_registry,sex_usable_registry
+NCT00004992,,1996,3234.0,False,NIH,pregnancy,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT00017953,LookAHEAD,2001,5145.0,True,NIH,obesity/weight,18,18,US-only,US-only,US-only,US-only,False,58.7,mean,False,True
+NCT00038727,DPPOS,1996,2779.0,True,NIH,pregnancy,1,1,US-only,US-only,US-only,US-only,False,52.42,mean,False,True
+NCT00094302,TOPCAT,2006,3445.0,True,NIH,HF,270,155,Multinational,Multinational,US-led multinational,US-led multinational,False,68.7,median,True,True
+NCT00232180,EMPHASIS-HF,2006,2743.0,True,industry,HF,307,51,Multinational,Multinational,US-led multinational,US-led multinational,False,,,False,True
+NCT00296374,PLANET 1,2006,353.0,True,industry,CKD,116,29,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,,,False,True
+NCT00296400,PLANET II,2006,237.0,True,industry,CKD,107,23,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,,,False,True
+NCT00327691,TNT,1998,8600.0,False,industry,CKD,313,181,Multinational,Multinational,US-led multinational,US-led multinational,False,,,False,False
+NCT00381134,,2003,92.0,False,NIH,HF,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT00397644,,2006,200.0,False,academic-or-other,staging/risk assessment,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT00432809,,2007,150.0,True,industry,type 2 diabetes,1,1,US-only,US-only,US-only,US-only,False,48.62,mean,True,True
+NCT00439777,,2007,4833.0,True,industry,other risk-factor management,305,23,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,True,57.7,mean,False,True
+NCT00440193,,2007,3449.0,True,industry,other risk-factor management,324,23,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,True,56.1,mean,False,True
+NCT00456521,,2007,793.0,True,industry,obesity/weight,9,9,US-only,US-only,US-only,US-only,False,45.82,mean,True,True
+NCT00498537,,2003,30.0,False,other US federal,HF,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT00532779,,2007,1742.0,True,industry,obesity/weight,34,34,US-only,US-only,US-only,US-only,False,44.14,mean,True,True
+NCT00553787,,2007,2487.0,True,industry,obesity/weight,6,6,US-only,US-only,US-only,US-only,False,51.1,mean,False,True
+NCT00641251,DSS,2008,120.0,False,industry,ASCVD,5,3,Multinational,Multinational,US-led multinational,Non-US-led multinational,False,,,False,False
+NCT00643201,,2008,5614.0,True,industry,other risk-factor management,381,73,Multinational,Multinational,US-led multinational,US-led multinational,True,56.92,mean,True,True
+NCT00749190,,2008,495.0,True,industry,CKD,116,19,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,58.29,mean,False,True
+NCT00783315,POWER,2008,415.0,False,industry,obesity/weight,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT00959660,SECRET,2009,100.0,True,NIH,HF,1,1,US-only,US-only,US-only,US-only,False,66.49,mean,True,True
+NCT00986154,,2009,8292.0,True,industry,other risk-factor management,454,82,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,55.8,mean,True,True
+NCT01011868,,2009,494.0,True,industry,CKD,99,56,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,58.82,mean,False,True
+NCT01032629,CANVAS,2009,4330.0,True,industry,HF,305,58,Multinational,Multinational,US-led multinational,US-led multinational,False,62.42,mean,True,True
+NCT01035255,PARADIGM-HF,2009,8442.0,True,industry,HF,1031,155,Multinational,Multinational,Non-US-led multinational,US-led multinational,False,63.8,mean,False,True
+NCT01092364,CITY,2010,365.0,True,NIH,obesity/weight,1,1,US-only,US-only,US-only,US-only,False,29.4,mean,True,True
+NCT01107717,,2009,318.0,True,industry,type 2 diabetes,1,1,US-only,US-only,US-only,US-only,False,45.54,mean,False,True
+NCT01131676,,2010,7064.0,True,industry,CKD,615,170,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,63.12,mean,False,True
+NCT01158131,,2009,75.0,False,other US federal,pregnancy,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT01159600,,2010,1504.0,True,industry,CKD,148,25,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,55.9,mean,False,True
+NCT01164501,,2010,741.0,True,industry,CKD,127,18,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,63.9,mean,False,True
+NCT01177813,,2010,986.0,True,industry,CKD,124,27,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,54.79,mean,False,True
+NCT01179048,LEADER®,2010,9341.0,True,industry,ASCVD,428,125,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,True,64.3,mean,False,True
+NCT01210001,,2010,499.0,True,industry,CKD,68,24,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,54.5,mean,False,True
+NCT01272219,,2011,3731.0,True,industry,ASCVD,226,73,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,45.1,mean,False,True
+NCT01289990,,2011,2705.0,True,industry,CKD,243,40,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,55.59,mean,False,True
+NCT01306214,,2011,566.0,True,industry,CKD,103,26,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,56.68,mean,False,True
+NCT01346462,PaCT,2011,513.0,False,academic-or-other,general/prevention,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT01370005,,2011,825.0,True,industry,CKD,120,35,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,60.23,mean,False,True
+NCT01394952,REWIND,2011,9901.0,True,industry,ASCVD,300,51,Multinational,Multinational,US-led multinational,US-led multinational,True,66.2,mean,True,True
+NCT01423266,,2009,78.0,False,academic-or-other,HF,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT01492361,REDUCE-IT,2011,8179.0,True,industry,other risk-factor management,410,176,Multinational,Multinational,US-led multinational,Non-US-led multinational,False,64.0,median,True,True
+NCT01649297,,2012,983.0,True,industry,CKD,139,39,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,58.22,mean,False,True
+NCT01693250,,2015,40.0,True,academic-or-other,obesity/weight,1,1,US-only,US-only,US-only,US-only,False,14.91,mean,False,True
+NCT01724632,,2012,276.0,False,academic-or-other,obesity/weight,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT01730534,DECLARE-TIMI58,2013,17190.0,True,industry,HF,805,234,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,63.92,mean,True,True
+NCT01776424,COMPASS,2013,27395.0,True,industry,other risk-factor management,565,53,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,68.22,mean,False,True
+NCT01794143,GRADE,2013,7850.0,True,NIH,type 2 diabetes,36,36,US-only,US-only,US-only,US-only,False,57.19,mean,True,True
+NCT01800968,FIGHT,2013,300.0,True,NIH,HF,25,25,US-only,US-only,US-only,US-only,False,59.73,mean,True,True
+NCT01807221,ARTS-HF,2013,1066.0,True,industry,HF,172,10,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,71.15,mean,False,True
+NCT01874431,ARTS-DN,2013,823.0,True,industry,HF,147,15,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,64.21,mean,False,True
+NCT01920711,PARAGON-HF,2014,4822.0,True,industry,HF,715,110,Multinational,Multinational,Non-US-led multinational,US-led multinational,False,,,True,True
+NCT01985360,ISCHEMIA-CKD,2014,777.0,True,NIH,staging/risk assessment,1,1,US-only,Multinational,US-led multinational,US-led multinational,False,63.0,mean,False,True
+NCT01989754,CANVAS-R,2014,5813.0,True,industry,HF,341,57,Multinational,Multinational,US-led multinational,US-led multinational,True,63.97,mean,True,True
+NCT02054897,SUSTAIN™1,2014,388.0,True,industry,type 2 diabetes,86,38,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,53.71,mean,False,True
+NCT02065791,CREDENCE,2014,4401.0,True,industry,CKD,575,152,Multinational,Multinational,US-led multinational,US-led multinational,True,63.02,mean,False,True
+NCT02196038,REHAB-HF,2014,349.0,True,NIH,HF,3,3,US-only,US-only,US-only,US-only,False,72.68,mean,True,True
+NCT02235077,ATHENA-HF,2014,360.0,True,NIH,HF,22,22,US-only,US-only,US-only,US-only,False,64.71,mean,True,True
+NCT02282397,DIaMonD,2014,316.0,False,industry,staging/risk assessment,30,27,Multinational,Multinational,US-led multinational,US-led multinational,False,,,False,False
+NCT02299414,CHAP,2015,2408.0,True,NIH,pregnancy,72,72,US-only,US-only,US-only,US-only,False,32.3,mean,False,True
+NCT02346162,,2015,326.0,False,NIH,pregnancy,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT02426138,,2015,44.0,True,academic-or-other,general/prevention,1,1,US-only,US-only,US-only,US-only,False,58.49,mean,False,True
+NCT02453711,,2015,957.0,True,industry,ASCVD,74,22,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,46.63,mean,True,True
+NCT02465515,,2015,9463.0,True,industry,ASCVD,607,146,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,64.13,mean,True,True
+NCT02540993,FIDELIO-DKD,2015,5734.0,True,industry,CKD,978,176,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,True,65.56,mean,True,True
+NCT02545049,FIGARO-DKD,2015,7352.0,True,industry,CKD,975,173,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,True,64.13,mean,True,True
+NCT02554890,PIONEER-HF,2016,887.0,True,industry,HF,123,123,US-only,US-only,US-only,US-only,False,,,False,True
+NCT02561221,PROPEL,2016,803.0,True,other US federal,ASCVD,1,1,US-only,US-only,US-only,US-only,False,49.38,mean,True,True
+NCT02597049,AWARD-10,2015,424.0,True,industry,ASCVD,41,13,Multinational,Multinational,US-led multinational,US-led multinational,True,57.27,mean,True,True
+NCT02636439,SECRET-II,2015,88.0,True,NIH,HF,1,1,US-only,US-only,US-only,US-only,False,68.8,mean,True,True
+NCT02692716,PIONEER 6,2017,3183.0,True,industry,ASCVD,228,71,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,66.0,mean,True,True
+NCT02736981,REACH,2016,382.0,False,NIH,obesity/weight,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT02763150,,2017,199.0,False,academic-or-other,pregnancy,2,2,US-only,US-only,US-only,US-only,False,,,False,False
+NCT02823379,,2015,62.0,False,NIH,obesity/weight,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT02829632,SMARTER,2015,39.0,False,academic-or-other,obesity/weight,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT02911337,WTLSSCHF,2015,60.0,False,academic-or-other,HF,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT02970942,,2016,320.0,True,industry,MASLD,158,39,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,True,54.99,mean,True,True
+NCT02996565,,2017,3071.0,True,other US federal,general/prevention,1,1,US-only,US-only,US-only,US-only,False,60.2,mean,True,True
+NCT02997943,SMART,2017,400.0,False,NIH,obesity/weight,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT03036124,DAPA-HF,2017,4744.0,True,industry,HF,419,86,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,66.32,mean,True,True
+NCT03036150,Dapa-CKD,2017,4304.0,True,industry,CKD,390,55,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,61.83,mean,True,True
+NCT03038620,,2017,235.0,True,industry,MASLD,1,1,US-only,US-only,US-only,US-only,False,50.18,mean,True,True
+NCT03057951,,2017,5988.0,True,industry,HF,619,135,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,71.87,mean,True,True
+NCT03057977,,2017,3730.0,True,industry,HF,520,92,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,66.82,mean,True,True
+NCT03185455,TextBP,2016,206.0,True,academic-or-other,pregnancy,1,1,US-only,US-only,US-only,US-only,False,28.0,mean,True,True
+NCT03311230,STEPUP,2017,602.0,True,industry,pregnancy,1,1,US-only,US-only,US-only,US-only,False,38.71,mean,False,True
+NCT03329079,,2018,80.0,True,academic-or-other,obesity/weight,1,1,US-only,US-only,US-only,US-only,False,54.2,mean,True,True
+NCT03367936,SMARTER,2018,502.0,False,NIH,obesity/weight,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT03439267,CorCal,2018,5765.0,False,academic-or-other,staging/risk assessment,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT03476785,LVH,2015,56.0,False,academic-or-other,HF,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT03496298,AMPLITUDE-O,2018,4076.0,True,industry,CKD,353,79,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,64.53,mean,True,True
+NCT03500835,,2019,161.0,True,academic-or-other,obesity/weight,1,1,US-only,US-only,US-only,US-only,False,15.83,mean,False,True
+NCT03548935,STEP 1,2018,1961.0,True,industry,staging/risk assessment,128,39,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,True,46.17,mean,True,True
+NCT03548987,STEP 4,2018,902.0,True,industry,staging/risk assessment,72,28,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,46.33,mean,True,True
+NCT03552757,STEP 2,2018,1210.0,True,industry,ASCVD,147,50,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,True,55.17,mean,True,True
+NCT03566693,MOBILE,2018,176.0,False,industry,staging/risk assessment,15,15,US-only,US-only,US-only,US-only,False,,,False,False
+NCT03574597,SELECT,2018,17604.0,True,industry,ASCVD,833,205,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,True,61.6,mean,True,True
+NCT03594110,,2019,6609.0,True,industry,CKD,240,47,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,63.32,mean,True,True
+NCT03611582,STEP 3,2018,611.0,True,industry,ASCVD,41,41,US-only,US-only,US-only,US-only,False,46.0,mean,True,True
+NCT03619213,DELIVER,2018,6263.0,True,industry,HF,348,66,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,71.67,mean,True,True
+NCT03693430,STEP 5,2018,304.0,True,industry,ASCVD,41,15,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,47.0,mean,True,True
+NCT03730662,SURPASS-4,2018,2002.0,True,industry,staging/risk assessment,216,74,Multinational,Multinational,US-led multinational,US-led multinational,True,63.61,mean,True,True
+NCT03749746,HH4NM,2019,148.0,False,academic-or-other,pregnancy,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT03779048,,2019,147.0,True,NIH,obesity/weight,1,1,US-only,US-only,US-only,US-only,False,48.5,mean,True,True
+NCT03799198,,2019,200.0,True,industry,obesity/weight,1,1,US-only,US-only,US-only,US-only,False,50.02,mean,True,True
+NCT03819153,FLOW,2019,3533.0,True,industry,CKD,413,117,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,66.62,mean,True,True
+NCT03832595,Kidney-CHAMP,2019,1596.0,True,NIH,general/prevention,1,1,US-only,US-only,US-only,US-only,False,73.59,mean,True,True
+NCT03872401,VESALIUS-CV,2019,12301.0,True,industry,ASCVD,852,145,Multinational,Multinational,US-led multinational,US-led multinational,False,65.4,mean,True,True
+NCT03882970,SURPASS-3,2019,1444.0,True,industry,MASLD,122,33,Multinational,Multinational,US-led multinational,US-led multinational,True,57.4,mean,True,True
+NCT03888066,DIAMOND,2019,1195.0,True,industry,HF,415,133,Multinational,Multinational,Non-US-led multinational,US-led multinational,False,66.88,mean,False,True
+NCT03900429,MAESTRO-NASH,2019,1759.0,False,industry,MASLD,247,90,Multinational,Multinational,US-led multinational,US-led multinational,True,,,False,False
+NCT03907462,SMART 2,2019,638.0,True,NIH,obesity/weight,1,1,US-only,US-only,US-only,US-only,False,22.94,mean,True,True
+NCT03914326,SOUL,2019,9651.0,True,industry,ASCVD,492,91,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,66.1,mean,True,True
+NCT03936660,COORDINATE,2019,1049.0,True,industry,general/prevention,44,44,US-only,US-only,US-only,US-only,False,70.06,median,True,True
+NCT03973424,PATH,2019,144.0,False,academic-or-other,obesity/weight,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT03987451,,2019,71.0,True,industry,MASLD,38,24,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,,,True,True
+NCT03987919,SURPASS-2,2019,1879.0,True,industry,type 2 diabetes,127,51,Multinational,Multinational,US-led multinational,US-led multinational,True,56.59,mean,True,True
+NCT04074161,STEP 8,2019,338.0,True,industry,ASCVD,19,19,US-only,US-only,US-only,US-only,False,49.07,mean,True,True
+NCT04166773,SYNERGY-NASH,2019,190.0,True,industry,ASCVD,112,47,Multinational,Multinational,US-led multinational,US-led multinational,False,54.41,mean,True,True
+NCT04184622,SURMOUNT-1,2019,2539.0,True,industry,ASCVD,118,54,Multinational,Multinational,US-led multinational,US-led multinational,True,44.9,mean,True,True
+NCT04435626,FINEARTS-HF,2020,6016.0,True,industry,HF,661,107,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,71.99,mean,True,True
+NCT04465721,NY-TREAT,2021,57.0,False,NIH,obesity/weight,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT04560998,STRIDE,2020,792.0,True,industry,ASCVD,283,88,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,66.6,mean,True,True
+NCT04660032,REMIND,2021,224.0,True,academic-or-other,pregnancy,1,1,US-only,US-only,US-only,US-only,False,32.34,mean,False,True
+NCT04676646,REALIZE-K,2021,366.0,True,industry,HF,89,12,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,70.88,mean,True,True
+NCT04708769,EVO,2021,524.0,False,academic-or-other,obesity/weight,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT04788511,STEP-HFpEF,2021,529.0,True,industry,HF,146,50,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,68.25,mean,True,True
+NCT04822181,ESSENCE,2021,1205.0,False,industry,MASLD,558,130,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,True,,,False,False
+NCT04847557,,2021,731.0,True,industry,HF,146,54,Multinational,Multinational,US-led multinational,US-led multinational,True,65.22,mean,True,True
+NCT04916470,STEP HFpEF DM,2021,617.0,False,industry,HF,180,54,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,,,False,False
+NCT04976881,PREPARED,2022,840.0,False,academic-or-other,pregnancy,1,1,US-only,US-only,US-only,US-only,False,,,False,False
+NCT05035095,OASIS 1,2021,667.0,True,industry,obesity/weight,56,13,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,49.75,mean,True,True
+NCT05215418,,2022,565.0,True,industry,obesity/weight,28,28,US-only,US-only,US-only,US-only,False,53.4,mean,True,True
+NCT05254002,CONFIDENCE,2022,1664.0,True,industry,CKD,173,46,Multinational,Multinational,Non-US-led multinational,Non-US-led multinational,False,66.49,mean,True,True
+NCT05412004,SURMOUNT-OSA,2022,469.0,True,industry,other risk-factor management,58,18,Multinational,Multinational,US-led multinational,US-led multinational,True,,,True,True
+NCT05564039,SURPASS-SWITCH,2022,282.0,True,industry,staging/risk assessment,38,11,Multinational,Multinational,US-led multinational,US-led multinational,False,57.6,mean,True,True
+NCT05822830,SURMOUNT-5,2023,751.0,True,industry,obesity/weight,32,30,Multinational,Multinational,US-led multinational,US-led multinational,True,44.7,mean,True,True
+NCT06046560,DRIVE,2021,200.0,True,industry,general/prevention,1,1,US-only,US-only,US-only,US-only,False,66.51,mean,True,True
